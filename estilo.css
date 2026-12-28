@@ -38,3 +38,15 @@ h1{
     width: 200px;
     border-radius: 10px;
 }
+
+.cartao-entrada{
+    border-left: 5px solid green;
+}
+
+.cartao-despesa{
+    border-left: 5px solid red;
+}
+
+.cartao-saldo{
+    border-left: 5px solid blue;
+}
