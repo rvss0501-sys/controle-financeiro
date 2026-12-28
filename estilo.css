@@ -1,0 +1,40 @@
+body{
+    background-color: #f5f6fa;
+    font-family: arial, sans-serif;
+    color: #333333;
+}
+
+h1{
+    color: #2e7d32;
+    font-size: 30px;
+    text-align: center;
+    margin: 30px;
+    padding: 20px;
+    background-color: #dcedc8;
+}
+
+.menu-lateral{
+    width: 220px;
+    min-height: 100vh;
+    background-color: #dcedc8;
+    padding: 20px;
+}
+
+.container-principal{
+    display: flex;
+}
+
+.conteudo-principal{
+    padding: 20px;
+}
+
+.cartoes-resumo{
+    display: flex;
+    gap: 20px;
+}
+.cartao{
+    background-color: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+}
