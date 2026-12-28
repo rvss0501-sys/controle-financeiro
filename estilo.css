@@ -37,8 +37,14 @@ h1{
     padding: 20px;
     width: 200px;
     border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0, 0.1);
 }
 
+.cartao-resumo{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
 .cartao-entrada{
     border-left: 5px solid green;
 }
@@ -49,4 +55,9 @@ h1{
 
 .cartao-saldo{
     border-left: 5px solid blue;
+}
+
+.cartao:hover{
+    transform: translateY(-5px);
+    transition: 0.3s;
 }
